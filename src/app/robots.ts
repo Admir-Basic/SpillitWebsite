@@ -3,8 +3,8 @@ import type { MetadataRoute } from 'next';
 import { routing } from '@/i18n/routing';
 import { env } from '@/lib/env';
 
-/** Invite links (/j/<code>) and guest game links (/q/<code>), with or without a locale prefix, are private: not crawled. */
-const privatePrefixes = ['/j/', '/q/'];
+/** Invite links (/j/<code>), guest game links (/q/<code>) and TV screens (/tv/<code>), with or without a locale prefix, are private: not crawled. */
+const privatePrefixes = ['/j/', '/q/', '/tv/'];
 
 export default function robots(): MetadataRoute.Robots {
   return {

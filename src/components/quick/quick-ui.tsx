@@ -12,6 +12,10 @@ const avatarSizes = {
   sm: 'size-7 text-xs',
   md: 'size-9 text-sm',
   lg: 'size-14 text-xl',
+  /** TV screen (`/tv/[code]`): grow on a 1080p display read from across the room. */
+  tvSm: 'size-7 text-xs 2xl:size-10 2xl:text-base',
+  tv: 'size-10 text-base 2xl:size-16 2xl:text-2xl',
+  tvLg: 'size-16 text-2xl 2xl:size-24 2xl:text-4xl',
 } as const;
 
 /** Profile photo when the player has one, otherwise the first letter of the nickname. Always decorative. */

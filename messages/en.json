@@ -792,6 +792,49 @@
       "goneBody": "It may have ended, or this browser is no longer part of it."
     }
   },
+  "Tv": {
+    "title": "Game screen",
+    "description": "Put a quick game of Spillit on the big screen for everyone in the room.",
+    "loading": "Loading the screen…",
+    "retry": "Try again",
+    "fullscreen": {
+      "enter": "Full screen",
+      "exit": "Exit full screen"
+    },
+    "lobby": {
+      "scan": "Scan to join",
+      "noApp": "No app needed",
+      "qrLabel": "QR code that opens {url}",
+      "waiting": "Waiting for the host to start…",
+      "players": "Players ({count})",
+      "empty": "Nobody is in yet. Scan the code to be first."
+    },
+    "question": {
+      "voting": "Vote on your phone",
+      "placing": "Who goes in which team?",
+      "answeredBy": "{name}: answered",
+      "waitingFor": "{name}: not yet"
+    },
+    "results": {
+      "notAnswered": "Didn't answer: {names}",
+      "next": "Next question coming up…"
+    },
+    "announce": {
+      "lobby": "Lobby. Waiting for the host to start."
+    },
+    "notFound": {
+      "title": "No screen for this code",
+      "body": "Check the link. The screen only works while the host has the guest link turned on for the game."
+    },
+    "cancelled": {
+      "title": "The game was called off",
+      "body": "Start a new quick game in the app and open its screen link."
+    },
+    "error": {
+      "title": "We couldn't load the screen",
+      "body": "Check the connection. We keep trying in the background."
+    }
+  },
   "NotFound": {
     "title": "Nothing to spill here",
     "body": "This page doesn't exist.",

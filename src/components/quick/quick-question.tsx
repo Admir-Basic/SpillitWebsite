@@ -247,7 +247,7 @@ function VoteView(props: VoteProps) {
 // ───────────── Results ─────────────
 
 /** Bars start at 0 and grow on the next frame (no growth under reduced motion — the transition is off). */
-function useGrown() {
+export function useGrown() {
   const [grown, setGrown] = useState(false);
   useEffect(() => {
     const id = requestAnimationFrame(() => setGrown(true));

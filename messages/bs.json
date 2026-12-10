@@ -792,6 +792,49 @@
       "goneBody": "Možda je završena ili ovaj browser više nije dio nje."
     }
   },
+  "Tv": {
+    "title": "Ekran igre",
+    "description": "Prikaži brzu igru na Spillitu na velikom ekranu za sve u prostoriji.",
+    "loading": "Učitavam ekran…",
+    "retry": "Pokušaj ponovo",
+    "fullscreen": {
+      "enter": "Cijeli ekran",
+      "exit": "Izađi iz cijelog ekrana"
+    },
+    "lobby": {
+      "scan": "Skeniraj i uđi u igru",
+      "noApp": "Ne treba ti aplikacija",
+      "qrLabel": "QR kod koji otvara {url}",
+      "waiting": "Čeka se da domaćin pokrene igru…",
+      "players": "Igrači ({count})",
+      "empty": "Još nema nikoga. Skeniraj kod i budi prvi."
+    },
+    "question": {
+      "voting": "Glasaj na svom telefonu",
+      "placing": "Ko ide u koji tim?",
+      "answeredBy": "{name}: glas je tu",
+      "waitingFor": "{name}: još ne"
+    },
+    "results": {
+      "notAnswered": "Bez odgovora: {names}",
+      "next": "Sljedeće pitanje stiže…"
+    },
+    "announce": {
+      "lobby": "Čekaonica. Čeka se da domaćin pokrene igru."
+    },
+    "notFound": {
+      "title": "Nema ekrana za ovaj kod",
+      "body": "Provjeri link. Ekran radi samo dok je domaćin uključio link za goste u toj igri."
+    },
+    "cancelled": {
+      "title": "Igra je otkazana",
+      "body": "Pokreni novu brzu igru u aplikaciji i otvori njen link za ekran."
+    },
+    "error": {
+      "title": "Ekran nije moguće učitati",
+      "body": "Provjeri vezu. Pokušavamo ponovo u pozadini."
+    }
+  },
   "NotFound": {
     "title": "Ovdje nema ništa",
     "body": "Ova stranica ne postoji.",
