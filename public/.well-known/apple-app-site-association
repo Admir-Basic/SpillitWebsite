@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["TEAMID.app.spillit.mobile"],
+        "components": [{ "/": "/j/*", "comment": "Group invite links" }],
+        "appID": "TEAMID.app.spillit.mobile",
+        "paths": ["/j/*"]
+      }
+    ]
+  }
+}

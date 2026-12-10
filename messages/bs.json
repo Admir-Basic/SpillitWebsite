@@ -1,0 +1,815 @@
+{
+  "Metadata": {
+    "title": "Spillit: svaki dan jedno pitanje za tvoju ekipu",
+    "description": "Tvoja ekipa. Svaki dan jedno pitanje. Bez milosti. Svi glasaju, rezultati sve otkriju.",
+    "titleTemplate": "{page} · Spillit",
+    "ogTagline": "Tvoja ekipa. Svaki dan jedno pitanje. Bez milosti.",
+    "ogAlt": "Spillit: svaki dan jedno pitanje za tvoju ekipu"
+  },
+  "Nav": {
+    "home": "Početna",
+    "support": "Podrška",
+    "download": "Preuzmi app",
+    "language": "Jezik",
+    "skipToContent": "Preskoči na sadržaj",
+    "main": "Glavni meni"
+  },
+  "Locale": {
+    "en": "English",
+    "bs": "Bosanski"
+  },
+  "Store": {
+    "appStore": "Preuzmi na App Storeu",
+    "googlePlay": "Nabavi na Google Playu",
+    "comingSoon": "Uskoro",
+    "opensInNewTab": "(otvara se u novoj kartici)"
+  },
+  "Home": {
+    "title": "Jedno pitanje dnevno za tvoju ekipu.",
+    "subtitle": "Ko bi prvi zaspao na svadbi? Ko bi na poruku odgovorio za tri dana? Svako veče stigne novo pitanje, svi glasaju, a onda kreće rasprava u chatu.",
+    "heroNote": "Besplatno za igranje. Bez emaila i broja telefona.",
+    "how": {
+      "title": "Kako to ide",
+      "subtitle": "Podesiš jednom, ostalo dolazi samo.",
+      "steps": {
+        "create": {
+          "title": "Napravi grupu",
+          "body": "Daj joj ime i izaberi kad stiže pitanje dana: svaki dan ili samo radnim danima."
+        },
+        "invite": {
+          "title": "Pozovi ekipu",
+          "body": "Podijeli link pozivnice. Prijatelji uđu jednim dodirom, bez ikakve registracije."
+        },
+        "play": {
+          "title": "Svaki dan jedno pitanje",
+          "body": "Glasaj, vidi koga je ekipa izabrala i raspravite to u chatu."
+        }
+      }
+    },
+    "modes": {
+      "title": "Nije uvijek isto pitanje",
+      "subtitle": "Pitanje dana mijenja oblik, a paketi donose još načina igre.",
+      "exampleLabel": "Primjer",
+      "items": {
+        "whoMostLikely": {
+          "name": "Ko bi najvjerovatnije",
+          "body": "Klasika. Svako bira nekoga iz ekipe, a rezultati pokažu ko je skupio najviše glasova.",
+          "example": "Ko bi najvjerovatnije zaspao na vlastitoj svadbi?",
+          "options": [
+            "Amar",
+            "Lejla",
+            "Dino",
+            "Sara"
+          ]
+        },
+        "yesNo": {
+          "name": "Da ili ne",
+          "body": "Lična pitanja, najčešće anonimna. Vide se samo ukupni rezultati, pa slobodno budi iskren.",
+          "example": "Jesi li ikad glumio da si bolestan samo da preskočiš žurku?",
+          "options": [
+            "👍 Da",
+            "👎 Ne"
+          ]
+        },
+        "wouldYouRather": {
+          "name": "Radije bi",
+          "body": "Dvije opcije, nema bježanja. Saznaj gdje ekipa zapravo stoji.",
+          "example": "Radije bi znao budućnost ili mijenjao prošlost?",
+          "options": [
+            "🔮 Znati budućnost",
+            "⏪ Mijenjati prošlost"
+          ]
+        },
+        "duel": {
+          "name": "Dvoboj 1 na 1",
+          "body": "Dvoje nasumičnih članova jedno protiv drugog, a ekipa bira pobjednika. Rivalstva zagarantovana.",
+          "example": "Amar protiv Dine: ko pobjeđuje u pikadu?",
+          "options": [
+            "Amar",
+            "Dino"
+          ]
+        },
+        "duo": {
+          "name": "2 na 2",
+          "body": "Dva nasumična para, jedno pitanje. Koji duo odnosi pobjedu?",
+          "example": "Koji duo bi prvi bio izbačen iz biblioteke?",
+          "options": [
+            "Amar i Lejla",
+            "Dino i Sara"
+          ]
+        },
+        "teams": {
+          "name": "Timovi",
+          "body": "Podijeli cijelu ekipu na dva tabora. Pobjeđuje raspored koji je najviše ljudi izabralo.",
+          "example": "Zombi apokalipsa: ko preživljava, a ko se pretvara?",
+          "options": [
+            "🛡️ Preživjeli",
+            "🧟 Zombiji"
+          ]
+        },
+        "predict": {
+          "name": "Predviđanja",
+          "body": "Opklade na budućnost ekipe. Sačuvaj rezultate i provjeri ih za nekoliko godina.",
+          "example": "Ko će se prvi odseliti u inostranstvo?",
+          "options": [
+            "Lejla",
+            "Sara",
+            "Kenan"
+          ]
+        },
+        "whatWouldTheyDo": {
+          "name": "Šta bi uradili?",
+          "body": "Jedan prijatelj, jedna nezgodna situacija. Pogodi kako bi reagovao, pa vidi ko ga najbolje poznaje.",
+          "example": "Dino nađe 100 KM na ulici. Šta radi?",
+          "options": [
+            "💰 Zadrži ih",
+            "👮 Preda ih policiji",
+            "🍻 Časti ekipu"
+          ]
+        }
+      }
+    },
+    "packs": {
+      "title": "Paketi",
+      "subtitle": "Otključaj paket coinima koje zaradiš igrajući ili ga kupi jednom za cijelu grupu. Svaki paket donosi još jedno pitanje dnevno.",
+      "adult": "18+",
+      "adultNote": "Paketi 18+ ostaju zaključani dok svi članovi grupe ne potvrde da su punoljetni.",
+      "more": "…i još paketa u aplikaciji, a novi stižu.",
+      "items": {
+        "goodVibes": {
+          "name": "Dobra vibra",
+          "subtitle": "Samo lijepa pitanja — komplimenti zagarantovani"
+        },
+        "jobs": {
+          "name": "Poslovi iz snova",
+          "subtitle": "Ko je rođen za koji posao — a kome ga nikad ne treba dati"
+        },
+        "duoVsDuo": {
+          "name": "Duo vs Duo",
+          "subtitle": "Dva para ulaze, jedan par pobjeđuje"
+        },
+        "spicy": {
+          "name": "Ljuto",
+          "subtitle": "Simpatije, bivši i flert — oprezno s ovim"
+        },
+        "manoAMano": {
+          "name": "Mano a mano",
+          "subtitle": "Dva imena, jedan pobjednik — ekipa odlučuje"
+        },
+        "whatWouldTheyDo": {
+          "name": "Šta bi uradili?",
+          "subtitle": "Pogodi kako bi tvoji prijatelji reagovali — i vidi ko ih najbolje zna"
+        },
+        "teams": {
+          "name": "Timovi",
+          "subtitle": "Podijeli ekipu na dva tima — svakome odredi stranu"
+        },
+        "classOfOurs": {
+          "name": "Razred",
+          "subtitle": "Nazad u školske klupe — ko je ko u našem razredu?"
+        }
+      }
+    },
+    "faq": {
+      "title": "Česta pitanja",
+      "items": [
+        {
+          "q": "Je li Spillit besplatan?",
+          "a": "Jeste. Pitanje dana je besplatno za svaku grupu. Dodatne pakete možeš otključati coinima koje zaradiš igrajući ili ih kupiti u aplikaciji. Premium je potpuno opcionalan."
+        },
+        {
+          "q": "Trebam li se registrovati emailom?",
+          "a": "Ne. Spillit ti na telefonu napravi anonimni nalog. Bez emaila, bez broja telefona, bez lozinke: samo izabereš nadimak."
+        },
+        {
+          "q": "Koliko nas treba biti?",
+          "a": "Najmanje troje. Pitanja o dvije osobe baš i nisu zabavna. Dok grupa ne skupi troje, aplikacija ti pomaže da pozoveš ostale."
+        },
+        {
+          "q": "Kad stiže pitanje dana?",
+          "a": "Grupa sama bira vrijeme, svaki dan ili samo radnim danima. Svi dobiju notifikaciju, a ko prvi otvori grupu, otkriva pitanje."
+        },
+        {
+          "q": "Vide li prijatelji kako sam glasao?",
+          "a": "Na većini pitanja vide, i to je pola zabave. Pitanja označena kao anonimna uvijek pokazuju samo ukupne rezultate, pa niko u grupi ne vidi ko je koga izabrao."
+        },
+        {
+          "q": "Čemu služe coini?",
+          "a": "Coine zarađuješ odgovaranjem, čuvanjem niza (streaka), pozivanjem prijatelja i, ako želiš, gledanjem kratkog videa. Trošiš ih na pakete, na svoje pitanje za ekipu ili na spašavanje izgubljenog niza."
+        },
+        {
+          "q": "Ima li sadržaja za odrasle?",
+          "a": "Neki paketi su označeni sa 18+. Ostaju zaključani dok svi članovi grupe ne potvrde da imaju 18 ili više godina."
+        },
+        {
+          "q": "Koji su jezici podržani?",
+          "a": "Za sada engleski i bosanski. Još jezika stiže."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Napravi grupu večeras.",
+      "body": "Pošalji link ekipi. Prvo pitanje stiže čim vas bude troje."
+    },
+    "demo": {
+      "label": "Probaj odmah",
+      "question": "Ko bi najvjerovatnije na poruku odgovorio tri dana kasnije?",
+      "names": [
+        "Amar",
+        "Lejla",
+        "Dino",
+        "Sara"
+      ],
+      "prompt": "Tvoj glas:",
+      "agree": "Ekipa misli isto što i ti.",
+      "disagree": "Ostali ne misle tako. Sad imate o čemu pričati.",
+      "votes": "{count, plural, one {# glas} few {# glasa} other {# glasova}}",
+      "again": "Glasaj ponovo",
+      "note": "Ovako izgleda svaki dan u aplikaciji, samo s tvojim prijateljima."
+    },
+    "marquee": [
+      "Ko bi se izgubio u vlastitom komšiluku?",
+      "Ko bi zaplakao na reklami za auto?",
+      "Ko bi pobijedio mačku u gledanju bez treptanja?",
+      "Ko bi poslao glasovnu poruku dužu od pet minuta?",
+      "Ko bi pokrenuo podcast koji niko nije tražio?",
+      "Ko bi ponio grickalice na sahranu?",
+      "Ko bi najduže izdržao bez telefona?",
+      "Ko bi greškom odgovorio svima na poslovnom mailu?",
+      "Ko bi ove godine udomio četvrtu mačku?",
+      "Ko bi se svađao s GPS-om?"
+    ],
+    "marqueeLabel": "Pitanja iz aplikacije"
+  },
+  "Legal": {
+    "draft": "Nacrt: tekst prije objave mora pregledati pravnik.",
+    "contents": "Sadržaj",
+    "updated": "Posljednja izmjena: 1. decembar 2026."
+  },
+  "Terms": {
+    "title": "Uslovi korištenja",
+    "description": "Pravila korištenja Spillita: nalozi, grupe, sadržaj korisnika, coini, kupovine, premium i reklame.",
+    "intro": "Pročitaj ove uslove prije nego što počneš koristiti Spillit. Iz njih ćeš saznati šta možeš očekivati od nas i šta mi očekujemo od tebe.",
+    "sections": [
+      {
+        "title": "O ovim uslovima",
+        "body": [
+          "Ovi Uslovi korištenja su ugovor između tebe i [Naziv firme], [adresa] (u daljem tekstu \"mi\"), koji upravlja mobilnom aplikacijom Spillit i web stranicom spillit.app (zajedno: \"Spillit\").",
+          "Instaliranjem ili korištenjem Spillita prihvataš ove uslove i našu Politiku privatnosti. Ako se s njima ne slažeš, nemoj koristiti Spillit."
+        ]
+      },
+      {
+        "title": "Ko može koristiti Spillit",
+        "list": [
+          "Moraš imati najmanje 13 godina. Ako zakon tvoje zemlje propisuje višu starosnu granicu za samostalno korištenje online usluga, do te dobi ti treba dozvola roditelja ili staratelja.",
+          "Paketi označeni sa 18+ namijenjeni su samo punoljetnim osobama. Ne smiješ potvrditi da imaš 18 ili više godina ako to nije istina.",
+          "Ne smiješ koristiti Spillit ako smo ti ranije zabranili pristup ili ako ti to zakon ne dozvoljava."
+        ]
+      },
+      {
+        "title": "Tvoj nalog",
+        "body": [
+          "Spillit pravi anonimni nalog vezan za instalaciju aplikacije na tvom uređaju. Ne trebaju ti email adresa ni broj telefona.",
+          "Odgovoran si za ono što se dešava na tvom nalogu i uređaju. Ako obrišeš aplikaciju ili izgubiš telefon prije nego što oporavak naloga postane dostupan, možda ti nećemo moći vratiti nalog, coine ni kupovine.",
+          "Nemoj praviti naloge da zaobiđeš zabranu, da manipulišeš glasovima ili nagradama, ni da se predstavljaš kao neko drugi."
+        ]
+      },
+      {
+        "title": "Grupe i igra",
+        "body": [
+          "Grupe su privatne. U njih se ulazi preko linka pozivnice ili uz odobrenje admina. Admin grupe može mijenjati postavke i uklanjati članove. Kad admin napusti grupu, uloga admina prelazi na člana koji je najduže u grupi.",
+          "Pitanja stižu u vrijeme koje grupa izabere, ali ne možemo garantovati tačno vrijeme, na primjer tokom održavanja ili kad uređaj zakasni s notifikacijama.",
+          "Pitanja su o ljudima iz tvoje grupe. Zamišljena su kao prijateljska zabava, pa tako i igraj."
+        ]
+      },
+      {
+        "title": "Tvoj sadržaj",
+        "body": [
+          "Ono što napraviš u Spillitu ostaje tvoje: nadimci, profilne slike, poruke u chatu, GIF-ovi koje šalješ, pitanja koja napišeš i tvoji glasovi (\"tvoj sadržaj\").",
+          "Daješ nam neisključivu, besplatnu licencu koja važi u cijelom svijetu da tvoj sadržaj čuvamo, obrađujemo i prikazujemo članovima tvojih grupa, i to samo koliko je potrebno da Spillit radi. Licenca prestaje kad se sadržaj ili nalog obriše, osim za kopije koje moramo čuvati kako je opisano u Politici privatnosti.",
+          "Potvrđuješ da imaš pravo dijeliti svoj sadržaj i da on ne krši ove uslove ni tuđa prava."
+        ]
+      },
+      {
+        "title": "Pravila ponašanja",
+        "body": [
+          "Dok koristiš Spillit, ne smiješ:"
+        ],
+        "list": [
+          "uznemiravati, maltretirati, prijetiti ili ponižavati bilo koga, niti koristiti Spillit da se okomiš na određenu osobu;",
+          "objavljivati govor mržnje ili sadržaj koji diskriminiše ljude zbog toga ko su;",
+          "objavljivati seksualni sadržaj u kojem su maloljetnici (tu nema tolerancije i takav sadržaj prijavljujemo nadležnima), niti dijeliti intimne snimke bilo koga bez pristanka;",
+          "dijeliti tuđe privatne podatke, poput adrese, broja telefona ili privatnih fotografija;",
+          "objavljivati nezakonit sadržaj, spam, prevare ili linkove koji navode na pogrešan trag;",
+          "predstavljati se kao druga osoba;",
+          "varati: iskorištavati greške, manipulisati coinima, nagradama ili glasovima, koristiti botove ili automatizovan pristup, niti rastavljati aplikaciju (reverse engineering);",
+          "zaobilaziti provjeru godina ili druga ograničenja."
+        ]
+      },
+      {
+        "title": "Prijave i moderacija",
+        "body": [
+          "Poruke, pitanja i članove možeš prijaviti direktno u aplikaciji. Admin grupe može ukloniti članove iz svoje grupe.",
+          "Prijave pregledamo i možemo ukloniti sadržaj, ograničiti funkcije, suspendovati ili obrisati nalog kad se prekrše ovi uslovi ili kad to zakon traži. Pitanja koja pišu igrači prolaze kroz automatski filter. Ne čitamo sav sadržaj, ali reagujemo kad nam se nešto prijavi.",
+          "Ako misliš da smo pogrešno odlučili, piši nam na [kontakt email] ili preko stranice podrške i ponovo ćemo pogledati slučaj."
+        ]
+      },
+      {
+        "title": "Coini",
+        "list": [
+          "Coini su virtuelna stavka koju koristiš unutar Spillita, na primjer za otključavanje paketa, postavljanje svog pitanja ili spašavanje niza. Dobijaš ograničenu, ličnu licencu da ih koristiš; oni nisu tvoje vlasništvo.",
+          "Coini nemaju novčanu vrijednost. Ne mogu se zamijeniti za pravi novac, prenijeti na drugi nalog niti prodati.",
+          "Kupljeni coini se ne vraćaju, osim kad povrat traži zakon ili pravila prodavnice aplikacija.",
+          "Možemo mijenjati koliko coina donose aktivnosti i koliko šta košta. Coine koje već imaš nećemo oduzimati, osim da ispravimo grešku, nakon povrata novca za kupovinu kojom su dobijeni (stanje tada može pasti ispod nule) ili kad se nalog ugasi zbog kršenja ovih uslova.",
+          "Brisanjem naloga gubiš i coine."
+        ]
+      },
+      {
+        "title": "Kupovine",
+        "body": [
+          "Sve kupovine pravim novcem (paketi coina, paketi pitanja i premium) obavljaju se preko Apple App Storea ili Google Playa. Važe njihovi uslovi prodaje i oni obrađuju plaćanje; mi nikad ne vidimo podatke tvoje kartice. Cijena ti se prikaže u prodavnici prije kupovine.",
+          "Paket otključan za grupu dostupan je svim članovima te grupe. Digitalni sadržaj isporučuje se odmah nakon kupovine. Kupovinom tražiš da ga isporučimo odmah i, gdje zakon to dozvoljava, gubiš pravo na odustanak od ugovora čim isporuka počne.",
+          "Povrat novca traži se od Applea ili Googlea, po njihovim pravilima. Ako se novac za kupovinu vrati, mogu se ukloniti i coini, paket ili premium koje si njome dobio."
+        ]
+      },
+      {
+        "title": "Premium",
+        "body": [
+          "Premium donosi dodatne pogodnosti opisane u aplikaciji, poput igre bez reklama i više coina. Može se nuditi kao jednokratna kupovina ili kao pretplata; premium grupe važi za sve članove te grupe.",
+          "Pretplata se automatski obnavlja na kraju svakog perioda, osim ako je otkažeš najkasnije 24 sata prije isteka, u postavkama pretplata na svom App Store ili Google Play nalogu. Brisanje aplikacije ili naloga ne otkazuje pretplatu. O promjeni cijene obavještava te prodavnica."
+        ]
+      },
+      {
+        "title": "Reklame",
+        "body": [
+          "Spillit može prikazivati opcionalne video reklame s nagradom: sam biraš da li ćeš pogledati video i za to dobiješ coine. Postoji dnevni limit, a nagrada stiže tek kad se video odgleda do kraja.",
+          "Reklame dolaze od trećih strana. Nismo odgovorni za proizvode i usluge koje one reklamiraju. Blokiranje ili manipulisanje reklamama može spriječiti dodjelu nagrade."
+        ]
+      },
+      {
+        "title": "Naš sadržaj",
+        "body": [
+          "Aplikacija, web stranica, pitanja i paketi, dizajn, ime Spillit i logo pripadaju nama ili našim davaocima licence. Smiješ ih koristiti samo za igranje Spillita, u lične i nekomercijalne svrhe. Ne smiješ ih kopirati, prodavati niti dalje distribuirati."
+        ]
+      },
+      {
+        "title": "Izmjene i dostupnost",
+        "body": [
+          "Spillit stalno unapređujemo i možemo dodavati, mijenjati ili uklanjati funkcije, pakete i pitanja. Spillit ponekad može biti nedostupan zbog održavanja ili tehničkih problema.",
+          "Ako ugasimo Spillit ili neku plaćenu funkciju, javit ćemo ti unaprijed i vratiti novac kad to zakon traži."
+        ]
+      },
+      {
+        "title": "Prestanak ugovora",
+        "body": [
+          "Spillit možeš prestati koristiti kad god hoćeš i obrisati nalog u aplikaciji pod Postavke ili preko stranice za brisanje naloga na našoj web stranici.",
+          "Možemo suspendovati ili ugasiti tvoj nalog ako ozbiljno ili više puta prekršiš ove uslove, ako to zakon traži ili da zaštitimo druge igrače. Tada se neiskorišteni coini i kupovine mogu izgubiti, osim ako zakon ne kaže drugačije."
+        ]
+      },
+      {
+        "title": "Odricanje od odgovornosti",
+        "body": [
+          "Spillit se pruža \"takav kakav jeste\". Trudimo se da radi, da bude siguran i zabavan, ali ne možemo obećati da nikad neće biti grešaka ni prekida. Nismo odgovorni za sadržaj koji objave drugi igrači.",
+          "U mjeri u kojoj zakon dozvoljava, ne odgovaramo za indirektnu ili posljedičnu štetu, a naša ukupna odgovornost prema tebi ograničena je na iznos koji si nam platio u 12 mjeseci prije zahtjeva.",
+          "Ništa u ovim uslovima ne ograničava odgovornost koja se po zakonu ne može ograničiti, na primjer za namjeru ili krupnu nepažnju, niti tvoja obavezna prava kao potrošača."
+        ]
+      },
+      {
+        "title": "Izmjene ovih uslova",
+        "body": [
+          "Ove uslove možemo mijenjati. Tada ćemo ažurirati datum na vrhu, a o važnim izmjenama obavijestit ćemo te u aplikaciji najmanje [30] dana prije nego što stupe na snagu. Ako i nakon toga nastaviš koristiti Spillit, važe novi uslovi."
+        ]
+      },
+      {
+        "title": "Mjerodavno pravo",
+        "body": [
+          "Na ove uslove primjenjuje se pravo [država]. Za sporove su nadležni sudovi u [grad, država]. Ako si potrošač, zadržavaš i zaštitu koju ti daju obavezni propisi zemlje u kojoj živiš i možeš pokrenuti postupak i tamo."
+        ]
+      },
+      {
+        "title": "Kontakt",
+        "body": [
+          "[Naziv firme], [adresa]. Email: [kontakt email]. Možeš nam pisati i preko stranice podrške."
+        ]
+      }
+    ]
+  },
+  "Privacy": {
+    "title": "Politika privatnosti",
+    "description": "Koje podatke Spillit prikuplja, zašto, ko ih obrađuje, koliko ih čuvamo i koja su tvoja prava.",
+    "intro": "Spillit je napravljen tako da traži što manje ličnih podataka: ne treba ti email, broj telefona ni pravo ime. Ova politika objašnjava šta ipak prikupljamo i zašto.",
+    "sections": [
+      {
+        "title": "Ko smo mi",
+        "body": [
+          "Spillitom upravlja [Naziv firme], [adresa] (u daljem tekstu \"mi\"). Mi smo kontrolor tvojih ličnih podataka u smislu Opće uredbe EU o zaštiti podataka (GDPR) i sličnih propisa.",
+          "Kontakt za pitanja o privatnosti: [kontakt email]. Ako imenujemo službenika za zaštitu podataka ili predstavnika u EU, njihovi podaci bit će navedeni ovdje."
+        ]
+      },
+      {
+        "title": "Ukratko",
+        "list": [
+          "Možeš igrati bez email adrese, broja telefona i pravog imena.",
+          "Tvoje grupe su privatne: ono što tamo objaviš vide samo članovi.",
+          "Tvoje lične podatke ne prodajemo.",
+          "Reklame su opcionalni videi, a u EU te prije personalizovanih reklama pitamo za saglasnost.",
+          "Nalog možeš obrisati u aplikaciji kad god hoćeš, i to odmah."
+        ]
+      },
+      {
+        "title": "Koje podatke prikupljamo",
+        "list": [
+          "Identifikatori naloga: nasumični ID instalacije koji aplikacija napravi na tvom uređaju i korisnički ID vezan za njega. Služe za anonimnu prijavu.",
+          "Profil: nadimak koji izabereš (i nadimci koje koristiš u pojedinim grupama) i, ako je dodaš, profilna slika.",
+          "Sadržaj u grupama: grupe koje napraviš ili u koje uđeš, tvoji glasovi, poruke u chatu, GIF-ovi i reakcije koje šalješ, pitanja koja napišeš, ocjene pitanja i prijave koje pošalješ.",
+          "Podaci o igri: nizovi (streak), stanje i historija coina, otključani paketi, premium status, iskorišteni referral i promo kodovi.",
+          "Podaci o kupovinama: proizvod, cijena, valuta, prodavnica, država, ID transakcije i status, kako ih Apple ili Google dostave preko RevenueCata. Podatke tvoje platne kartice nikad ne dobijamo.",
+          "Podaci o uređaju: platforma (iOS ili Android), verzija aplikacije, jezik aplikacije, vremenska zona i token za push notifikacije. Tiketi podrške poslani iz aplikacije sadrže i model uređaja i verziju operativnog sistema.",
+          "Potvrda godina: da li si potvrdio da imaš 18 ili više godina. Datum rođenja ne tražimo.",
+          "Podrška: poruke koje nam pošalješ i, ako je navedeš, tvoja email adresa.",
+          "Tehnički podaci: IP adresa i serverski logovi potrebni za rad i zaštitu usluge, te izvještaji o padovima aplikacije i dijagnostički podaci."
+        ]
+      },
+      {
+        "title": "Zašto ih koristimo i na kojem pravnom osnovu",
+        "list": [
+          "Da bi igra radila (nalog, grupe, pitanja dana, glasanje, rezultati, chat, notifikacije i podrška): izvršenje ugovora s tobom (član 6(1)(b) GDPR-a).",
+          "Za obradu kupovina, dodjelu coina, paketa i premiuma te vođenje računovodstvene evidencije: ugovor i zakonske obaveze (član 6(1)(b) i (c) GDPR-a).",
+          "Za sigurnost Spillita: pregled prijava, moderaciju sadržaja, sprečavanje spama, prevara i zloupotreba te ograničavanje broja zahtjeva: naš legitimni interes da usluga bude sigurna (član 6(1)(f) GDPR-a).",
+          "Za ispravljanje grešaka i unapređenje aplikacije pomoću zbirne statistike koja poštuje privatnost: naš legitimni interes da proizvod radi (član 6(1)(f) GDPR-a). Ne pratimo te kroz druge aplikacije i web stranice.",
+          "Za prikaz opcionalnih reklama s nagradom i, ako to dozvoliš, personalizovanih reklama: tvoja saglasnost tamo gdje je potrebna (član 6(1)(a) GDPR-a), koju u aplikaciji možeš povući kad god želiš.",
+          "Za slanje push notifikacija: tek kad ih dozvoliš na uređaju. Možeš ih isključiti u postavkama telefona ili posebno za svaku grupu u aplikaciji."
+        ]
+      },
+      {
+        "title": "Ko šta vidi",
+        "body": [
+          "Članovi tvojih grupa vide tvoj nadimak, profilnu sliku, poruke u chatu i, kod običnih pitanja, kako si glasao. Kod anonimnih pitanja niko u grupi ne vidi ko je za koga glasao: aplikacija pokazuje samo ukupne rezultate, i to tek kad glasaju najmanje tri osobe.",
+          "Stranica pozivnice na našoj web stranici pokazuje samo naziv grupe i broj članova. Naša podrška vidi podatke tvog naloga kad je to potrebno da odgovori na zahtjev ili pregleda prijavu."
+        ]
+      },
+      {
+        "title": "Pružaoci usluga",
+        "body": [
+          "Koristimo pažljivo odabrane pružaoce usluga koji podatke obrađuju u naše ime i po ugovoru s nama:"
+        ],
+        "list": [
+          "Hosting i baza podataka: [Hosting provider], serveri u [regija]. Ovdje se čuvaju nalog, podaci o igri i profilne slike.",
+          "Push notifikacije: Expo (650 Industries, Inc.), koji notifikacije dostavlja preko Google Firebase Cloud Messaginga i Apple Push Notification servisa. Oni dobijaju push token i tekst notifikacije.",
+          "Kupovine: RevenueCat, Inc. dobija tvoj korisnički ID, podatke o kupovinama i, za kupovine za grupu, ID grupe. Samo plaćanje obrađuju Apple i Google kao samostalni kontrolori, po svojim politikama privatnosti.",
+          "Reklame: Google AdMob (Google Ireland Limited) prikazuje opcionalne video reklame s nagradom. Saglasnost se prikuplja Googleovom platformom za poruke korisnicima (UMP); na iOS-u se reklamni identifikator koristi samo ako dozvoliš praćenje.",
+          "GIF-ovi: Klipy omogućava pretragu GIF-ova u chatu. Kad pretražuješ, pojam pretrage i tvoja IP adresa šalju se Klipyju, a GIF-ovi se učitavaju s njihovih servera.",
+          "Izvještaji o padovima: [Crash reporting provider] dobija izvještaje o padovima aplikacije i dijagnostičke podatke.",
+          "Analitika: [Analytics provider], za zbirnu statistiku koja poštuje privatnost. Web stranica koristi analitiku bez kolačića.",
+          "Email: [Email provider], za odgovore na zahtjeve podršci poslane s email adresom."
+        ]
+      },
+      {
+        "title": "Prenos podataka van EU",
+        "body": [
+          "Neki pružaoci usluga nalaze se u Sjedinjenim Američkim Državama ili tamo obrađuju podatke. U tom slučaju prenos je zaštićen standardnim ugovornim klauzulama EU ili Okvirom EU i SAD-a o privatnosti podataka (Data Privacy Framework)."
+        ]
+      },
+      {
+        "title": "Koliko dugo čuvamo podatke",
+        "list": [
+          "Nalog, profil i sadržaj u grupama: dok tvoj nalog postoji.",
+          "Nakon brisanja naloga: ime i slika se odmah uklanjaju i izlaziš iz svih grupa. Poruke koje si poslao ostaju u chatu grupe, ali umjesto tvog imena piše „Obrisan korisnik“, a tvoji raniji glasovi ostaju dio rezultata grupe, bez tvog profila.",
+          "Podaci o kupovinama i evidencija coina: koliko traže poreski i računovodstveni propisi, najčešće do [10] godina.",
+          "Tiketi podrške: do [24 mjeseca] nakon zatvaranja tiketa.",
+          "Serverski logovi: do [30 dana]. Izvještaji o padovima: do [90 dana]. Rezervne kopije se prepisuju u roku od [30 dana]."
+        ]
+      },
+      {
+        "title": "Brisanje naloga",
+        "body": [
+          "U aplikaciji: Postavke → Obriši nalog. Brisanje je trenutno i ne može se poništiti.",
+          "Bez aplikacije: pošalji zahtjev na našoj stranici za brisanje naloga. Rješavamo ga u roku od 30 dana.",
+          "Brisanje naloga ne otkazuje pretplatu u App Storeu ili Google Playu; pretplatu otkaži na svom nalogu u prodavnici."
+        ]
+      },
+      {
+        "title": "Tvoja prava",
+        "body": [
+          "Zavisno od toga gdje živiš, imaš pravo da:"
+        ],
+        "list": [
+          "pristupiš svojim podacima i dobiješ njihovu kopiju;",
+          "ispraviš netačne podatke;",
+          "tražiš brisanje svojih podataka;",
+          "ograničiš određenu obradu ili joj se usprotiviš, uključujući obradu na osnovu legitimnog interesa;",
+          "dobiješ svoje podatke u prenosivom formatu;",
+          "povučeš saglasnost kad god želiš, bez uticaja na raniju obradu;",
+          "podneseš pritužbu nadležnom tijelu za zaštitu ličnih podataka."
+        ],
+        "outro": "Za ostvarivanje prava piši nam na [kontakt email] ili preko forme za podršku i navedi svoj ID korisnika iz postavki aplikacije, da bismo pronašli tvoj nalog. Odgovaramo u roku od mjesec dana."
+      },
+      {
+        "title": "Djeca",
+        "body": [
+          "Spillit nije namijenjen djeci mlađoj od 13 godina. U nekim zemljama dob od koje sam možeš pristati na online usluge je viša (do 16 godina); do te dobi ti treba dozvola roditelja.",
+          "Paketi 18+ dostupni su samo osobama koje su potvrdile da su punoljetne, i to samo u grupama u kojima su to potvrdili svi članovi. Ako saznamo da Spillit koristi dijete mlađe od 13 godina, brišemo nalog."
+        ]
+      },
+      {
+        "title": "Sigurnost",
+        "body": [
+          "Sve veze su šifrovane (HTTPS). Tokeni za prijavu čuvaju se u sigurnoj memoriji tvog uređaja. Pristup podacima imaju samo ljudi kojima je potreban; naši administrativni alati traže dvofaktorsku autentifikaciju i bilježe svaku radnju."
+        ]
+      },
+      {
+        "title": "Ova web stranica",
+        "body": [
+          "Web stranica ne koristi kolačiće za praćenje, pa nema ni bannera za kolačiće. Naš server zbog sigurnosti bilježi zahtjeve (uključujući IP adrese). Poruke poslane preko forme za podršku i forme za brisanje naloga stižu u naš inbox podrške, zajedno s email adresom koju upišeš."
+        ]
+      },
+      {
+        "title": "Izmjene ove politike",
+        "body": [
+          "Kad promijenimo ovu politiku, ažurirat ćemo datum na vrhu. O važnim izmjenama obavijestit ćemo te i u aplikaciji."
+        ]
+      },
+      {
+        "title": "Kontakt",
+        "body": [
+          "[Naziv firme], [adresa]. Email: [kontakt email]."
+        ]
+      }
+    ]
+  },
+  "DeleteAccount": {
+    "title": "Brisanje naloga",
+    "description": "Kako obrisati Spillit nalog u aplikaciji ili zahtjevom preko weba i šta se dešava s tvojim podacima.",
+    "intro": "Svoj Spillit nalog možeš obrisati kad god hoćeš: direktno u aplikaciji ili formom ispod, ako aplikaciju više nemaš.",
+    "inAppTitle": "U aplikaciji (odmah)",
+    "inAppSteps": [
+      "Otvori Spillit i dodirni zupčanik na početnom ekranu da otvoriš Postavke.",
+      "Dodirni Obriši nalog.",
+      "Potvrdi. Nalog se briše istog trena i odjavljuješ se."
+    ],
+    "whatTitle": "Šta se dešava kad obrišeš nalog",
+    "whatList": [
+      "Tvoj profil postaje anoniman: ime i profilna slika se uklanjaju.",
+      "Izlaziš iz svih svojih grupa. Ako si bio admin, uloga prelazi na člana koji je najduže u grupi. Grupa u kojoj ne ostane nijedan član se briše.",
+      "Tvoje poruke ostaju u razgovoru, ali umjesto tvog imena piše „Obrisan korisnik“.",
+      "Coini, otključani paketi, nizovi i premium nestaju zauvijek. Brisanje se ne može poništiti.",
+      "Push token i povezani nalozi za prijavu se uklanjaju, a ti se odjavljuješ sa svih uređaja."
+    ],
+    "keptTitle": "Šta zadržavamo",
+    "keptBody": "Podaci o kupovinama i evidencija coina čuvaju se, bez tvog profila, onoliko dugo koliko traže poreski i računovodstveni propisi. Detalji su u Politici privatnosti.",
+    "privacyLink": "Pročitaj Politiku privatnosti",
+    "subscriptionTitle": "Prvo otkaži pretplatu",
+    "subscriptionBody": "Brisanje naloga ne otkazuje aktivnu pretplatu u App Storeu ili Google Playu. Otkaži je u postavkama svog naloga u prodavnici, inače ti prodavnica može nastaviti naplaćivati.",
+    "webTitle": "Nemaš više aplikaciju? Zatraži brisanje ovdje",
+    "webBody": "Pošalji nam ovu formu i obrisat ćemo tvoj nalog u roku od 30 dana, a potvrdu ti šaljemo emailom. Možda ćemo te prije toga zamoliti da potvrdiš da je nalog tvoj.",
+    "form": {
+      "userIdHint": "Nalazi se u aplikaciji pod Postavke → Nalog. Nemaš više aplikaciju? Ostavi prazno i u napomeni nam napiši nazive grupa i svoj nadimak.",
+      "note": "Napomena",
+      "noteHint": "Sve što nam pomaže da nađemo tvoj nalog, na primjer nazivi grupa i tvoj nadimak.",
+      "confirm": "Razumijem da je brisanje trajno i da gubim coine, pakete i premium.",
+      "submit": "Zatraži brisanje",
+      "successTitle": "Zahtjev je primljen",
+      "successBody": "Obrisat ćemo tvoj nalog u roku od 30 dana i javiti ti se na email adresu koju si upisao."
+    }
+  },
+  "Support": {
+    "title": "Podrška",
+    "description": "Kontaktiraj Spillit tim, prijavi grešku ili zatraži pomoć oko kupovina, uz odgovore na česta pitanja.",
+    "intro": "Pitanja, greške ili ideje? Čitamo svaku poruku i obično odgovaramo u roku od dva radna dana.",
+    "inAppTitle": "Imaš aplikaciju?",
+    "inAppBody": "Najbrže je preko Postavke → Podrška u aplikaciji. Podaci o uređaju se dodaju sami, a naši odgovori stižu direktno u aplikaciju.",
+    "formTitle": "Piši nam",
+    "faqTitle": "Česta pitanja",
+    "faq": [
+      {
+        "q": "Gdje mogu naći svoj ID korisnika?",
+        "a": "Otvori Postavke preko zupčanika na početnom ekranu. ID korisnika je pod Nalog. Navedi ga kad nam pišeš, da bismo lakše našli tvoj nalog."
+      },
+      {
+        "q": "Imam novi telefon. Mogu li zadržati nalog?",
+        "a": "Nalog je vezan za instalaciju aplikacije. Povezivanje s Apple ili Google nalogom za oporavak stiže uskoro. Do tada nova instalacija pravi novi nalog, pa nam piši sa starim ID-jem korisnika ako ti treba pomoć."
+      },
+      {
+        "q": "Kupio sam coine, ali nisu stigli.",
+        "a": "Potvrda kupovine nekad potraje minut. Zatvori i ponovo otvori aplikaciju. Ako coina nema ni nakon 15 minuta, piši nam uz temu „Kupovine i coini“ i navedi broj narudžbe s računa iz prodavnice."
+      },
+      {
+        "q": "Kako da dobijem povrat novca?",
+        "a": "Plaćanja obrađuju Apple i Google, pa se povrat traži kod njih: na iPhoneu preko Appleove stranice „Report a Problem“, na Androidu u historiji narudžbi na Google Playu."
+      },
+      {
+        "q": "Kako da otkažem pretplatu?",
+        "a": "Na iPhoneu: Postavke → tvoje ime → Pretplate. Na Androidu: Google Play → Profil → Plaćanja i pretplate → Pretplate. Brisanje aplikacije ne otkazuje pretplatu."
+      },
+      {
+        "q": "Neko u grupi je bezobrazan. Šta mogu uraditi?",
+        "a": "Dugo pritisni poruku da je prijaviš, ili prijavi pitanje ili člana preko njegovog menija. Admin grupe može ukloniti članove, a mi pregledamo svaku prijavu."
+      },
+      {
+        "q": "Ne stižu mi notifikacije.",
+        "a": "Provjeri jesu li notifikacije za Spillit dozvoljene u postavkama telefona i uključene u postavkama grupe. I režim štednje baterije ih može usporiti."
+      },
+      {
+        "q": "Kako da obrišem nalog?",
+        "a": "U aplikaciji: Postavke → Obriši nalog. Bez aplikacije, iskoristi formu na našoj stranici za brisanje naloga."
+      }
+    ]
+  },
+  "Forms": {
+    "required": "obavezno",
+    "optional": "nije obavezno",
+    "category": "Tema",
+    "categories": {
+      "CONTACT": "Opće pitanje",
+      "BUG": "Nešto ne radi",
+      "FEEDBACK": "Ideja ili utisak",
+      "PAYMENT": "Kupovine i coini",
+      "DELETE_ACCOUNT": "Obriši moj nalog"
+    },
+    "email": "Email",
+    "emailHint": "Koristimo ga samo da ti odgovorimo.",
+    "subject": "Naslov",
+    "message": "Poruka",
+    "messageHint": "Napiši šta se desilo. Kod grešaka: šta si uradio i šta si očekivao.",
+    "userId": "ID korisnika",
+    "userIdHint": "Nije obavezno. Nalazi se u aplikaciji pod Postavke → Nalog.",
+    "honeypot": "Ostavi ovo polje prazno",
+    "counter": "{count} od {max} znakova",
+    "submit": "Pošalji poruku",
+    "submitting": "Šaljem…",
+    "successTitle": "Poruka je poslana",
+    "successBody": "Hvala! Odgovorit ćemo na email adresu koju si upisao, obično u roku od dva radna dana.",
+    "again": "Pošalji novu poruku",
+    "errors": {
+      "validation": "Provjeri formu: neko polje nedostaje, predugo je ili email adresa nije ispravna.",
+      "rateLimited": "Poslao si nekoliko poruka u kratkom roku. Pokušaj ponovo za otprilike sat vremena.",
+      "network": "Ne možemo doći do servera. Provjeri internet vezu i pokušaj ponovo.",
+      "generic": "Nešto je pošlo po zlu kod nas. Pokušaj ponovo malo kasnije."
+    }
+  },
+  "Invite": {
+    "title": "Pozivnica u grupu",
+    "description": "Pozvan si u grupu na Spillitu, igri s jednim pitanjem dnevno za ekipu.",
+    "invitedTo": "Pozvan si u grupu",
+    "members": "{count} od {max} članova",
+    "full": "Grupa je trenutno puna. Zamoli admina da napravi mjesta.",
+    "subtitle": "Pridruži se ekipi na Spillitu i odgovarajte zajedno na jedno pitanje dnevno.",
+    "openInApp": "Otvori u Spillitu",
+    "copy": "Kopiraj link pozivnice",
+    "copied": "Link je kopiran",
+    "copyFailed": "Kopiranje nije uspjelo. Označi link i kopiraj ga ručno.",
+    "linkLabel": "Link pozivnice",
+    "noApp": "Još nemaš Spillit?",
+    "noAppSteps": "Instaliraj aplikaciju, dodirni Pridruži se grupi i zalijepi link pozivnice. Odmah ćeš biti u grupi.",
+    "loading": "Učitavam pozivnicu…",
+    "invalidTitle": "Ova pozivnica više ne važi",
+    "invalidBody": "Link je možda zamijenjen novim ili je grupa obrisana. Zamoli nekoga iz grupe da ti pošalje novu pozivnicu.",
+    "errorTitle": "Pozivnicu nije moguće učitati",
+    "errorBody": "Pokušaj ponovo za koji trenutak. Ako imaš aplikaciju, pozivnicu možeš otvoriti i tamo.",
+    "privacy": "Ovdje prikazujemo samo naziv grupe i broj članova, nikad ko je u njoj."
+  },
+  "Quick": {
+    "title": "Brza igra",
+    "description": "Uđi u brzu igru na Spillitu direktno u browseru. Bez aplikacije.",
+    "loading": "Učitavam igru…",
+    "invalidTitle": "Ovaj link ne radi",
+    "invalidBody": "Provjeri link ili zamoli domaćina da ga pošalje ponovo.",
+    "errorTitle": "Igru nije moguće učitati",
+    "errorBody": "Provjeri vezu i pokušaj ponovo.",
+    "retry": "Pokušaj ponovo",
+    "invite": "{host} te zove u brzu igru",
+    "players": "{count, plural, one {# igrač u igri} few {# igrača u igri} other {# igrača u igri}}",
+    "alreadyPlaying": "Igra je već počela. Uskoči, možeš se pridružiti i usred runde.",
+    "nickname": "Tvoj nadimak",
+    "nicknameHint": "{min}–{max} znakova. Ovako će te vidjeti ostali.",
+    "join": "Pridruži se",
+    "joining": "Ulazim…",
+    "noApp": "Ne treba ti aplikacija. Igraš ovdje, u browseru.",
+    "legal": "Ulaskom u igru prihvataš <terms>Uslove korištenja</terms> i <privacy>Politiku privatnosti</privacy>.",
+    "playingAs": "ti si {name}",
+    "you": "ti",
+    "host": "domaćin",
+    "guest": "gost",
+    "offline": "Veza je prekinuta. Povezujem se ponovo…",
+    "closed": {
+      "ENDED": {
+        "title": "Ova igra je završena",
+        "body": "Zamoli {host} da pokrene novu i ponovo podijeli link."
+      },
+      "GUESTS_OFF": {
+        "title": "Ova igra ne prima goste",
+        "body": "Zamoli {host} da uključi goste pa pokušaj ponovo."
+      },
+      "FULL": {
+        "title": "Igra je puna",
+        "body": "Trenutno nema mjesta za još gostiju. Pokušaj ponovo ako neko izađe."
+      }
+    },
+    "errors": {
+      "NICKNAME_LENGTH": "Nadimak mora imati od {min} do {max} znakova.",
+      "NICKNAME_TAKEN": "Neko u ovoj igri već koristi taj nadimak. Izaberi drugi.",
+      "TEXT_NOT_ALLOWED": "Taj nadimak nije dozvoljen. Probaj neki drugi.",
+      "RATE_LIMITED": "Previše pokušaja. Sačekaj trenutak pa probaj ponovo.",
+      "USER_BANNED": "Ovaj uređaj ne može ulaziti u igre.",
+      "INVALID_CHOICE": "Taj odgovor ovdje nije dozvoljen. Na nekim pitanjima ne možeš izabrati sebe.",
+      "NETWORK": "Server nije dostupan. Provjeri vezu i pokušaj ponovo.",
+      "GENERIC": "Nešto nije u redu. Pokušaj ponovo."
+    },
+    "lobby": {
+      "title": "Čeka se da {host} pokrene igru",
+      "body": "Ostani na ovoj stranici. Prvo pitanje će se pojaviti ovdje.",
+      "players": "Igrači ({count})"
+    },
+    "hotSeat": {
+      "label": "Vruća stolica",
+      "about": "sva pitanja su o igraču {name}",
+      "answer": "Odgovor: {name}",
+      "said": "{name} bira: {answer}",
+      "noAnswer": "{name} nije odgovorio/la na ovo pitanje.",
+      "match": "Pogodak!",
+      "miss": "Ovaj put ne."
+    },
+    "play": {
+      "progress": "{current} / {total}",
+      "progressLabel": "Pitanje {current} od {total}",
+      "answered": "Odgovorilo {answered} od {total}",
+      "anonymous": "Anonimno",
+      "pickOne": "Dodirni svoj odgovor",
+      "pickMany": "Izaberi jedno ili više",
+      "pickDuo": "Izaberi par",
+      "vs": "VS",
+      "confirm": "Potvrdi ({count})",
+      "teamsHint": "Rasporedi sve u timove",
+      "teamsPlaced": "raspoređeno {placed} od {total}",
+      "teamsConfirm": "Zaključaj timove",
+      "putIn": "{name} ide u tim {team}",
+      "votedTitle": "Tvoj glas je zabilježen",
+      "yourPick": "Tvoj izbor: {answer}",
+      "waitingOthers": "Čekamo ostale…",
+      "nextSoon": "Čeka se da {host} nastavi…",
+      "loadingQuestion": "Stiže pitanje…",
+      "unsupportedTitle": "Na ovo pitanje može se odgovoriti samo u aplikaciji",
+      "unsupportedBody": "Strpi se malo, sljedeće će se pojaviti ovdje."
+    },
+    "results": {
+      "votes": "{count, plural, one {# glas} few {# glasa} other {# glasova}}",
+      "winner": "pobjednik",
+      "yours": "Tvoj izbor",
+      "hidden": "Rezultati ostaju skriveni dok ne glasa najmanje {count} igrača.",
+      "anonymousNote": "Anonimno pitanje: niko ne vidi ko je kako glasao.",
+      "noVotes": "Niko nije glasao na ovom pitanju.",
+      "didntVote": "Na ovom pitanju nisi glasao/la.",
+      "teamsAgree": "slaže se {percent}%",
+      "teamsEmpty": "Niko"
+    },
+    "announce": {
+      "results": "Stigli su rezultati."
+    },
+    "summary": {
+      "title": "Igra je gotova",
+      "mostPicked": "Najviše biran/a",
+      "mostInSync": "U skladu s ekipom",
+      "votes": "{count, plural, one {# glas} few {# glasa} other {# glasova}}",
+      "matches": "{count, plural, one {# pogodak} few {# pogotka} other {# pogodaka}}",
+      "knowsBest": "Ko najbolje poznaje igrača {name}",
+      "knowsScore": "{matches} od {total}",
+      "questions": "Ko je šta osvojio",
+      "tie": "Nema jasnog pobjednika",
+      "noVotes": "Bez glasova"
+    },
+    "cta": {
+      "title": "Hoćeš ovo svaki dan sa svojom ekipom?",
+      "body": "Spillit tvojoj grupi šalje jedno pitanje dnevno. Svi glasaju, a onda rezultati sve otkriju.",
+      "joinGroup": "Zatraži ulazak u ovu grupu",
+      "joinGroupHint": "Otvara pozivnicu grupe. Ako imaš aplikaciju, ulaziš pravo u grupu koju vodi {host}."
+    },
+    "ended": {
+      "cancelledTitle": "Igra je otkazana",
+      "cancelledBody": "{host} ju je prekinuo/la prije nego što je krenula. Traži novi link kad počne sljedeća.",
+      "removedTitle": "Domaćin te je uklonio iz ove igre",
+      "removedBody": "U ovoj rundi više ne možeš igrati.",
+      "goneTitle": "Ova igra više nije dostupna",
+      "goneBody": "Možda je završena ili ovaj browser više nije dio nje."
+    }
+  },
+  "NotFound": {
+    "title": "Ovdje nema ništa",
+    "body": "Ova stranica ne postoji.",
+    "back": "Nazad na početnu"
+  },
+  "Footer": {
+    "tagline": "Svaki dan jedno pitanje za tvoju ekipu.",
+    "legal": "Pravno i pomoć",
+    "terms": "Uslovi",
+    "privacy": "Privatnost",
+    "deleteAccount": "Brisanje naloga",
+    "support": "Podrška",
+    "copyright": "© {year} Spillit"
+  },
+  "Theme": {
+    "label": "Tema",
+    "system": "Sistem",
+    "light": "Svijetla",
+    "dark": "Tamna"
+  }
+}

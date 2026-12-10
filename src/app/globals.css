@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+/*
+ * Theme values come from src/theme/tokens.ts → src/theme/css.ts, which renders
+ * the raw `--sp-*` variables in the root layout. Never hardcode colors here.
+ * Theme follows the OS unless the visitor picked one (`data-theme="light|dark"` on <html>, ThemeToggle).
+ */
+@custom-variant dark {
+  &:where([data-theme='dark'], [data-theme='dark'] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme='light']), :root:not([data-theme='light']) *) {
+      @slot;
+    }
+  }
+}
+
+@theme inline {
+  /* Spillit tokens (PLAN.md §12) */
+  --color-bg: var(--sp-bg);
+  --color-surface: var(--sp-surface);
+  --color-surface-alt: var(--sp-surface-alt);
+  --color-border: var(--sp-border);
+  --color-primary: var(--sp-primary);
+  --color-primary-deep: var(--sp-primary-deep);
+  --color-accent: var(--sp-accent);
+  --color-on-accent: var(--sp-on-accent);
+  --color-pink: var(--sp-pink);
+  --color-sky: var(--sp-sky);
+  --color-sun: var(--sp-sun);
+  --color-danger: var(--sp-danger);
+  --color-text: var(--sp-text);
+  --color-text-muted: var(--sp-text-muted);
+  --color-on-dark: var(--sp-on-dark);
+  --color-on-light: var(--sp-on-light);
+  /* Accent text / links (lime on dark, violet on light) — lime itself is a fill only. */
+  --color-highlight: var(--sp-highlight);
+  /* Web-only: the dark closing band (ink in light theme, surface in dark) */
+  --color-band: var(--sp-band);
+
+  /* Tinted backgrounds for chips and calm cards */
+  --color-primary-soft: var(--sp-primary-soft);
+  --color-accent-soft: var(--sp-accent-soft);
+  --color-pink-soft: var(--sp-pink-soft);
+  --color-sky-soft: var(--sp-sky-soft);
+  --color-sun-soft: var(--sp-sun-soft);
+
+  /* Colored text, AA on bg / surface / surface-alt / matching *-soft */
+  --color-primary-text: var(--sp-primary-text);
+  --color-accent-text: var(--sp-accent-text);
+  --color-pink-text: var(--sp-pink-text);
+  --color-sky-text: var(--sp-sky-text);
+  --color-sun-text: var(--sp-sun-text);
+
+  /* Result bars in rank order */
+  --color-bar-1: var(--sp-bar-1);
+  --color-bar-2: var(--sp-bar-2);
+  --color-bar-3: var(--sp-bar-3);
+  --color-bar-4: var(--sp-bar-4);
+  --color-bar-5: var(--sp-bar-5);
+  --color-bar-6: var(--sp-bar-6);
+  --color-bar-7: var(--sp-bar-7);
+
+  --radius-card: var(--sp-radius-card);
+  --radius-input: var(--sp-radius-input);
+  --radius-pill: var(--sp-radius-pill);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Motion (the site is for a game — playful, but everything stops under prefers-reduced-motion). */
+@theme {
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-wiggle: wiggle 0.6s ease-in-out;
+  --animate-marquee: marquee 50s linear infinite;
+  --animate-pop-in: pop-in 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-8px);
+    }
+  }
+  @keyframes wiggle {
+    0%,
+    100% {
+      transform: rotate(0);
+    }
+    25% {
+      transform: rotate(-12deg) scale(1.1);
+    }
+    75% {
+      transform: rotate(10deg) scale(1.1);
+    }
+  }
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes pop-in {
+    from {
+      opacity: 0;
+      transform: scale(0.85);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  @keyframes confetti {
+    from {
+      opacity: 1;
+      transform: translate(0, 0) rotate(0);
+    }
+    to {
+      opacity: 0;
+      transform: translate(var(--dx), var(--dy)) rotate(var(--rot));
+    }
+  }
+}
+
+/* Scroll reveal: only hides content once JS has marked <html data-js> (no JS → everything visible). */
+[data-js] .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.6s ease-out,
+    transform 0.6s ease-out;
+}
+[data-js] .reveal[data-shown] {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-js] .reveal {
+    transform: none;
+    transition: opacity 0.3s;
+  }
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+@layer base {
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-bg text-text antialiased;
+  }
+  /* Visible keyboard focus everywhere (lime ring on the dark brand background). */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-highlight;
+  }
+  summary {
+    @apply cursor-pointer list-none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}

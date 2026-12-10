@@ -1,0 +1,3 @@
+# app-ads.txt for Spillit (Google AdMob). Served at https://spillit.app/app-ads.txt (developer website in the store listings).
+# TODO before launch: replace this comment with the line from AdMob -> Apps -> app-ads.txt, e.g.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

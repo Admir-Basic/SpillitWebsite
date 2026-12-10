@@ -1,0 +1,815 @@
+{
+  "Metadata": {
+    "title": "Spillit: daily questions for your friend group",
+    "description": "Your friends. Daily questions. Spill it. One question a day, everyone votes, the results spill the tea.",
+    "titleTemplate": "{page} · Spillit",
+    "ogTagline": "Your friends. Daily questions. Spill it.",
+    "ogAlt": "Spillit: one question a day for your friend group"
+  },
+  "Nav": {
+    "home": "Home",
+    "support": "Support",
+    "download": "Get the app",
+    "language": "Language",
+    "skipToContent": "Skip to content",
+    "main": "Main"
+  },
+  "Locale": {
+    "en": "English",
+    "bs": "Bosanski"
+  },
+  "Store": {
+    "appStore": "Download on the App Store",
+    "googlePlay": "Get it on Google Play",
+    "comingSoon": "Coming soon",
+    "opensInNewTab": "(opens in a new tab)"
+  },
+  "Home": {
+    "title": "One question a day for your group.",
+    "subtitle": "Who'd fall asleep first at a wedding? Who'd reply to a text three days later? Every evening a new question lands, everyone votes, and then the group chat takes over.",
+    "heroNote": "Free to play. No email or phone number needed.",
+    "how": {
+      "title": "How it goes",
+      "subtitle": "Set it up once, the rest comes on its own.",
+      "steps": {
+        "create": {
+          "title": "Create a group",
+          "body": "Name it and choose when the daily question drops: every day or only on weekdays."
+        },
+        "invite": {
+          "title": "Invite your crew",
+          "body": "Share the invite link. Friends join in one tap, no sign-up forms."
+        },
+        "play": {
+          "title": "One question a day",
+          "body": "Vote, see who the group picked and argue about it in the chat."
+        }
+      }
+    },
+    "modes": {
+      "title": "It's not always the same question",
+      "subtitle": "The question of the day changes shape, and packs bring even more ways to play.",
+      "exampleLabel": "Example",
+      "items": {
+        "whoMostLikely": {
+          "name": "Who's most likely",
+          "body": "The classic. Everyone picks a friend from the group, and the results show who got the most votes.",
+          "example": "Who's most likely to fall asleep at their own wedding?",
+          "options": [
+            "Amar",
+            "Lejla",
+            "Dino",
+            "Sara"
+          ]
+        },
+        "yesNo": {
+          "name": "Yes or no",
+          "body": "Personal questions, usually anonymous. Only the totals are revealed, so honesty is safe.",
+          "example": "Have you ever pretended to be sick to skip a party?",
+          "options": [
+            "👍 Yes",
+            "👎 No"
+          ]
+        },
+        "wouldYouRather": {
+          "name": "Would you rather",
+          "body": "Two options, no escape. Find out where the group really stands.",
+          "example": "Would you rather know the future or change the past?",
+          "options": [
+            "🔮 Know the future",
+            "⏪ Change the past"
+          ]
+        },
+        "duel": {
+          "name": "1v1 duel",
+          "body": "Two random members face off and the group picks the winner. Rivalries guaranteed.",
+          "example": "Amar vs Dino: who wins at darts?",
+          "options": [
+            "Amar",
+            "Dino"
+          ]
+        },
+        "duo": {
+          "name": "2v2",
+          "body": "Two random pairs, one question. Which duo takes it?",
+          "example": "Which duo gets kicked out of a library first?",
+          "options": [
+            "Amar & Lejla",
+            "Dino & Sara"
+          ]
+        },
+        "teams": {
+          "name": "Teams",
+          "body": "Split the whole group into two camps. The most common split wins.",
+          "example": "Zombie apocalypse: who survives and who turns?",
+          "options": [
+            "🛡️ Survivors",
+            "🧟 Zombies"
+          ]
+        },
+        "predict": {
+          "name": "Predictions",
+          "body": "Bets on the group's future. Save the results and check back in a few years.",
+          "example": "Who'll be the first to move abroad?",
+          "options": [
+            "Lejla",
+            "Sara",
+            "Kenan"
+          ]
+        },
+        "whatWouldTheyDo": {
+          "name": "What would they do?",
+          "body": "One friend, one tricky situation. Guess their reaction, then see who knows them best.",
+          "example": "Dino finds €100 on the street. What does he do?",
+          "options": [
+            "💰 Keeps it",
+            "👮 Hands it in",
+            "🍻 Buys a round"
+          ]
+        }
+      }
+    },
+    "packs": {
+      "title": "Packs",
+      "subtitle": "Unlock a pack with coins you earn by playing, or buy it once for the whole group. Each pack adds one extra question a day.",
+      "adult": "18+",
+      "adultNote": "18+ packs stay locked unless every member of the group has confirmed they're an adult.",
+      "more": "…and more packs in the app, with new ones on the way.",
+      "items": {
+        "goodVibes": {
+          "name": "Good vibes",
+          "subtitle": "Only kind questions — compliments guaranteed"
+        },
+        "jobs": {
+          "name": "Dream jobs",
+          "subtitle": "Who's born for which job — and who should never get it"
+        },
+        "duoVsDuo": {
+          "name": "Duo vs Duo",
+          "subtitle": "Two pairs enter, one pair wins"
+        },
+        "spicy": {
+          "name": "Spicy",
+          "subtitle": "Crushes, exes and flirting — handle with care"
+        },
+        "manoAMano": {
+          "name": "Mano a mano",
+          "subtitle": "Two names, one winner — the group decides"
+        },
+        "whatWouldTheyDo": {
+          "name": "What would they do?",
+          "subtitle": "Guess how your friends react — then see who knows them best"
+        },
+        "teams": {
+          "name": "Teams",
+          "subtitle": "Split the group in two — pick a side for everyone"
+        },
+        "classOfOurs": {
+          "name": "Our class",
+          "subtitle": "Back to school — who's who in our class?"
+        }
+      }
+    },
+    "faq": {
+      "title": "Questions",
+      "items": [
+        {
+          "q": "Is Spillit free?",
+          "a": "Yes. The question of the day is free for every group. Extra packs can be unlocked with coins you earn by playing, or bought in the app. Premium is completely optional."
+        },
+        {
+          "q": "Do I need to sign up with an email?",
+          "a": "No. Spillit creates an anonymous account on your phone. No email, no phone number, no password: you just pick a nickname."
+        },
+        {
+          "q": "How many people do we need?",
+          "a": "At least three. Questions about two people aren't much fun. Until your group has three members, the app helps you invite the rest."
+        },
+        {
+          "q": "When does the daily question arrive?",
+          "a": "Your group picks the time, every day or only on weekdays. Everyone gets a notification, and the first person to open the group reveals the question."
+        },
+        {
+          "q": "Can my friends see how I voted?",
+          "a": "On most questions, yes. That's half the fun. Questions marked as anonymous only ever show totals, so nobody in the group can see who picked what."
+        },
+        {
+          "q": "What are coins for?",
+          "a": "You earn coins by answering, keeping your streak, inviting friends and, if you want, watching a short video. Spend them on packs, on asking the group your own question or on saving a lost streak."
+        },
+        {
+          "q": "Is there adult content?",
+          "a": "Some packs are marked 18+. They stay locked unless every member of the group has confirmed they're 18 or older."
+        },
+        {
+          "q": "Which languages are supported?",
+          "a": "English and Bosnian for now. More languages are on the way."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Start a group tonight.",
+      "body": "Send the link to your friends. The first question arrives as soon as there are three of you."
+    },
+    "demo": {
+      "label": "Try it",
+      "question": "Who is most likely to reply to a text three days later?",
+      "names": [
+        "Amar",
+        "Lejla",
+        "Dino",
+        "Sara"
+      ],
+      "prompt": "Your vote:",
+      "agree": "The group agrees with you.",
+      "disagree": "The others don't see it that way. Now you have something to talk about.",
+      "votes": "{count, plural, one {# vote} other {# votes}}",
+      "again": "Vote again",
+      "note": "This is every day in the app, just with your own friends."
+    },
+    "marquee": [
+      "Who would get lost in their own neighbourhood?",
+      "Who would cry at a car advert?",
+      "Who would win a staring contest with a cat?",
+      "Who would send a voice message longer than five minutes?",
+      "Who would start a podcast nobody asked for?",
+      "Who would bring snacks to a funeral?",
+      "Who would survive longest without their phone?",
+      "Who would accidentally reply-all at work?",
+      "Who would adopt a fourth cat this year?",
+      "Who would argue with the GPS?"
+    ],
+    "marqueeLabel": "Questions from the app"
+  },
+  "Legal": {
+    "draft": "Draft: this text still needs legal review before launch.",
+    "contents": "Contents",
+    "updated": "Last updated: 1 December 2026"
+  },
+  "Terms": {
+    "title": "Terms of Use",
+    "description": "The rules for using Spillit: accounts, groups, user content, coins, purchases, premium and ads.",
+    "intro": "Please read these terms before you use Spillit. They explain what you can expect from us and what we expect from you.",
+    "sections": [
+      {
+        "title": "About these terms",
+        "body": [
+          "These Terms of Use are an agreement between you and [Company name], [address] (\"we\", \"us\"), the operator of the Spillit mobile app and the website spillit.app (together, \"Spillit\").",
+          "By installing or using Spillit you agree to these terms and to our Privacy Policy. If you don't agree, please don't use Spillit."
+        ]
+      },
+      {
+        "title": "Who can use Spillit",
+        "list": [
+          "You must be at least 13 years old. If the law of your country sets a higher minimum age for using online services on your own, you need your parent's or guardian's permission until you reach it.",
+          "Packs marked 18+ are only for adults. You must not confirm that you are 18 or older if you are not.",
+          "You must not use Spillit if you were previously banned by us or if the law forbids you from using it."
+        ]
+      },
+      {
+        "title": "Your account",
+        "body": [
+          "Spillit creates an anonymous account linked to the app installation on your device. You don't need an email address or phone number.",
+          "You are responsible for what happens on your account and your device. If you uninstall the app or lose your phone before account recovery is available, we may not be able to restore your account, coins or purchases.",
+          "Do not create accounts to get around a ban, to manipulate votes or rewards, or to pretend to be someone else."
+        ]
+      },
+      {
+        "title": "Groups and the game",
+        "body": [
+          "Groups are private. People join through an invite link or with the admin's approval. The group admin can change group settings and remove members. When the admin leaves, the admin role passes to the member who has been in the group the longest.",
+          "Questions are delivered at the time your group chooses, but we can't guarantee exact timing, for example during maintenance or when notifications are delayed by your device.",
+          "Questions are about people in your group. They are meant as friendly fun: please play in that spirit."
+        ]
+      },
+      {
+        "title": "Your content",
+        "body": [
+          "You keep ownership of what you create in Spillit: nicknames, profile photos, chat messages, GIFs you send, questions you write and your votes (\"your content\").",
+          "You give us a worldwide, non-exclusive, royalty-free licence to store, process and show your content to the members of your groups, only as needed to run Spillit. The licence ends when your content or account is deleted, except for copies we must keep as described in the Privacy Policy.",
+          "You confirm that you have the right to share your content and that it doesn't break these terms or anyone else's rights."
+        ]
+      },
+      {
+        "title": "Rules of behaviour",
+        "body": [
+          "When you use Spillit you must not:"
+        ],
+        "list": [
+          "harass, bully, threaten or humiliate anyone, or use Spillit to target a specific person;",
+          "post hate speech or content that discriminates against people for who they are;",
+          "post sexual content involving minors (we have zero tolerance and report it to the authorities), or share intimate images of anyone without consent;",
+          "share other people's private information, such as addresses, phone numbers or private photos;",
+          "post illegal content, spam, scams or misleading links;",
+          "pretend to be another person;",
+          "cheat: exploit bugs, manipulate coins, rewards or votes, use bots or automated access, or reverse-engineer the app;",
+          "get around age gates or other restrictions."
+        ]
+      },
+      {
+        "title": "Reports and moderation",
+        "body": [
+          "You can report chat messages, questions and members directly in the app. Group admins can remove members from their group.",
+          "We review reports and may remove content, limit features, suspend or delete accounts when these terms are broken or when the law requires it. Questions written by players go through an automatic filter. We don't read all content, but we act when something is reported to us.",
+          "If you think we made a wrong decision, contact us at [contact email] or through the support page and we'll take another look."
+        ]
+      },
+      {
+        "title": "Coins",
+        "list": [
+          "Coins are a virtual item that you can use inside Spillit, for example to unlock packs, ask your own question or save a streak. You get a limited, personal licence to use them; you don't own them.",
+          "Coins have no cash value. They can't be exchanged for real money, transferred to another account or sold.",
+          "Purchased coins are non-refundable, except where the law or the rules of the app store require a refund.",
+          "We may change how many coins activities earn and how much things cost. We won't take away coins you already have, except to correct errors, after a refund of the purchase that gave you the coins (your balance may then go below zero) or when an account is terminated for breaking these terms.",
+          "Coins are lost when you delete your account."
+        ]
+      },
+      {
+        "title": "Purchases",
+        "body": [
+          "All purchases with real money (coin bundles, packs and premium) are made through the Apple App Store or Google Play. Their terms of sale apply and they process the payment; we never see your card details. Prices are shown in the store before you buy.",
+          "A pack unlocked for a group is available to all members of that group. Digital content is delivered right after the purchase. By buying, you ask us to deliver it immediately and, where the law allows, you lose the right of withdrawal once delivery has started.",
+          "Refunds are requested from Apple or Google under their policies. If a purchase is refunded, the coins, pack or premium it gave you may be removed."
+        ]
+      },
+      {
+        "title": "Premium",
+        "body": [
+          "Premium gives you extra features described in the app, such as no ads and more coins. It may be offered as a one-time purchase or as a subscription; group premium benefits all members of that group.",
+          "Subscriptions renew automatically at the end of each period unless you cancel at least 24 hours before it ends, in the subscription settings of your App Store or Google Play account. Uninstalling the app or deleting your account does not cancel a subscription. Price changes are announced by the store."
+        ]
+      },
+      {
+        "title": "Ads",
+        "body": [
+          "Spillit can show optional rewarded videos: you choose to watch one and get coins in return. Daily limits apply, and the reward is only given after the video has played to the end.",
+          "Ads are provided by third parties. We are not responsible for the products or services they advertise. Blocking or manipulating ads may stop rewards from being credited."
+        ]
+      },
+      {
+        "title": "Our content",
+        "body": [
+          "The app, the website, the questions and packs, the design, the name Spillit and the logo belong to us or our licensors. You may use them only to play Spillit for personal, non-commercial purposes. You may not copy, sell or redistribute them."
+        ]
+      },
+      {
+        "title": "Changes and availability",
+        "body": [
+          "We keep improving Spillit and may add, change or remove features, packs and questions. Spillit may sometimes be unavailable because of maintenance or technical problems.",
+          "If we shut down Spillit or a paid feature, we will tell you in advance and give refunds where the law requires it."
+        ]
+      },
+      {
+        "title": "Ending the agreement",
+        "body": [
+          "You can stop using Spillit at any time and delete your account in the app under Settings or through the delete account page on our website.",
+          "We may suspend or close your account if you seriously or repeatedly break these terms, if the law requires it or to protect other players. In that case unused coins and purchases may be lost, unless the law says otherwise."
+        ]
+      },
+      {
+        "title": "Disclaimers and liability",
+        "body": [
+          "Spillit is provided \"as is\". We do our best to keep it running, safe and fun, but we can't promise it will always be error-free or available. We are not responsible for content posted by other players.",
+          "To the extent the law allows, we are not liable for indirect or consequential damages, and our total liability to you is limited to the amount you paid us in the 12 months before the claim.",
+          "Nothing in these terms limits liability that cannot be limited by law, such as for intent or gross negligence, or your mandatory rights as a consumer."
+        ]
+      },
+      {
+        "title": "Changes to these terms",
+        "body": [
+          "We may update these terms. We'll change the date at the top and, for important changes, let you know in the app at least [30] days before they take effect. If you keep using Spillit after that, the new terms apply."
+        ]
+      },
+      {
+        "title": "Governing law",
+        "body": [
+          "These terms are governed by the laws of [country]. Disputes are handled by the courts of [city, country]. If you are a consumer, you also keep the protection of the mandatory laws of the country where you live and may bring a claim there."
+        ]
+      },
+      {
+        "title": "Contact",
+        "body": [
+          "[Company name], [address]. Email: [contact email]. You can also reach us through the support page."
+        ]
+      }
+    ]
+  },
+  "Privacy": {
+    "title": "Privacy Policy",
+    "description": "What data Spillit collects, why, who processes it, how long we keep it and what your rights are.",
+    "intro": "Spillit is built to need as little personal data as possible: no email, no phone number, no real name required. This policy explains what we do collect and why.",
+    "sections": [
+      {
+        "title": "Who we are",
+        "body": [
+          "Spillit is operated by [Company name], [address] (\"we\", \"us\"). We are the controller of your personal data under the EU General Data Protection Regulation (GDPR) and similar laws.",
+          "Contact for privacy questions: [contact email]. If we appoint a data protection officer or an EU representative, their details will be listed here."
+        ]
+      },
+      {
+        "title": "The short version",
+        "list": [
+          "You can play without an email address, phone number or real name.",
+          "Your groups are private: only their members see what you post there.",
+          "We don't sell your personal data.",
+          "Ads are optional videos, and in the EU we ask for your consent before personalised ads are used.",
+          "You can delete your account in the app at any time, with immediate effect."
+        ]
+      },
+      {
+        "title": "Data we collect",
+        "list": [
+          "Account identifiers: a random installation ID created by the app on your device and the user ID linked to it. They are used to sign you in anonymously.",
+          "Profile: the nickname you choose (and the nicknames you use in each group) and, if you add one, a profile photo.",
+          "Group content: groups you create or join, your votes, chat messages, GIFs and reactions you send, questions you write, question ratings and reports you submit.",
+          "Game data: streaks, coin balance and coin history, unlocked packs, premium status, referral and promo codes you used.",
+          "Purchase records: product, price, currency, store, country, transaction ID and status, as reported by Apple or Google through RevenueCat. We never receive your payment card details.",
+          "Device data: platform (iOS or Android), app version, app language, time zone and the push notification token. Support tickets sent from the app also include the device model and operating system version.",
+          "Age confirmation: whether you confirmed that you are 18 or older. We don't ask for your date of birth.",
+          "Support: messages you send us and, if you provide it, your email address.",
+          "Technical data: IP address and server logs needed to run and protect the service, plus crash reports and diagnostic data."
+        ]
+      },
+      {
+        "title": "Why we use it and on what legal basis",
+        "list": [
+          "To provide the game (account, groups, daily questions, votes, results, chat, notifications and support): performance of our contract with you (Art. 6(1)(b) GDPR).",
+          "To process purchases, credit coins, packs and premium, and keep accounting records: contract and legal obligations (Art. 6(1)(b) and (c) GDPR).",
+          "To keep Spillit safe: reviewing reports, moderating content, preventing spam, fraud and abuse, rate limiting: our legitimate interest in a safe service (Art. 6(1)(f) GDPR).",
+          "To fix crashes and improve the app with privacy-friendly, aggregated statistics: our legitimate interest in a working product (Art. 6(1)(f) GDPR). We don't track you across other apps or websites.",
+          "To show optional rewarded ads and, where you allow it, personalised ads: your consent where required (Art. 6(1)(a) GDPR), which you can withdraw at any time in the app.",
+          "To send push notifications: only after you allow them on your device. You can turn them off in your phone's settings or per group in the app."
+        ]
+      },
+      {
+        "title": "Who can see what",
+        "body": [
+          "Members of your groups see your nickname, profile photo, chat messages and, on regular questions, how you voted. On anonymous questions nobody in the group can see who voted for what: the app only shows totals, and only once at least three people have voted.",
+          "The invite page on our website shows only the group's name and number of members. Our support staff can see your account data when it is needed to answer a request or review a report."
+        ]
+      },
+      {
+        "title": "Service providers",
+        "body": [
+          "We use carefully selected providers who process data on our behalf and under contract with us:"
+        ],
+        "list": [
+          "Hosting and database: [Hosting provider], servers in [region]. Stores the account, game data and profile photos.",
+          "Push notifications: Expo (650 Industries, Inc.), which delivers notifications through Google Firebase Cloud Messaging and the Apple Push Notification service. They receive the push token and the notification text.",
+          "Purchases: RevenueCat, Inc. receives your user ID, purchase records and, for purchases made for a group, the group ID. Payments themselves are processed by Apple and Google as independent controllers under their own privacy policies.",
+          "Ads: Google AdMob (Google Ireland Limited) shows optional rewarded videos. Consent is collected with Google's User Messaging Platform; on iOS the advertising identifier is only used if you allow tracking.",
+          "GIFs: Klipy provides GIF search in the chat. When you search, your search term and IP address are sent to Klipy, and GIFs load from their servers.",
+          "Crash reporting: [Crash reporting provider] receives crash reports and diagnostic data.",
+          "Analytics: [Analytics provider], used for aggregated, privacy-friendly statistics. The website uses analytics without cookies.",
+          "Email: [Email provider], used to answer support requests sent with an email address."
+        ]
+      },
+      {
+        "title": "International transfers",
+        "body": [
+          "Some providers are based in the United States or process data there. In that case transfers are protected by the EU Standard Contractual Clauses or the EU–US Data Privacy Framework."
+        ]
+      },
+      {
+        "title": "How long we keep data",
+        "list": [
+          "Account, profile and group content: while your account exists.",
+          "After you delete your account: your name and photo are removed immediately and you are removed from all groups. Messages you sent stay in the group chat but show \"Deleted user\" instead of your name, and your past votes remain part of group results without your profile.",
+          "Purchase records and the coin ledger: as long as tax and accounting laws require, typically up to [10] years.",
+          "Support tickets: up to [24 months] after the ticket is closed.",
+          "Server logs: up to [30 days]. Crash reports: up to [90 days]. Backups are overwritten within [30 days]."
+        ]
+      },
+      {
+        "title": "Deleting your account",
+        "body": [
+          "In the app: Settings → Delete account. Deletion is immediate and cannot be undone.",
+          "Without the app: send a request on our delete account page. We handle it within 30 days.",
+          "Deleting your account does not cancel a subscription in the App Store or Google Play; please cancel it in your store account."
+        ]
+      },
+      {
+        "title": "Your rights",
+        "body": [
+          "Depending on where you live, you have the right to:"
+        ],
+        "list": [
+          "access your data and get a copy of it;",
+          "correct inaccurate data;",
+          "have your data deleted;",
+          "restrict or object to certain processing, including processing based on legitimate interests;",
+          "receive your data in a portable format;",
+          "withdraw consent at any time, without affecting earlier processing;",
+          "lodge a complaint with your local data protection authority."
+        ],
+        "outro": "To use your rights, write to [contact email] or use the support form, and include your User ID from the app's settings so we can find your account. We reply within one month."
+      },
+      {
+        "title": "Children",
+        "body": [
+          "Spillit is not meant for children under 13. In some countries the age at which you can agree to online services yourself is higher (up to 16); below that age you need a parent's permission.",
+          "18+ packs are only available to people who confirmed they are adults, and only in groups where every member has confirmed it. If we learn that a child under 13 uses Spillit, we delete the account."
+        ]
+      },
+      {
+        "title": "Security",
+        "body": [
+          "All connections are encrypted (HTTPS). Sign-in tokens are stored in your device's secure storage. Access to data is limited to the people who need it; our admin tools require two-factor authentication and log every action."
+        ]
+      },
+      {
+        "title": "This website",
+        "body": [
+          "The website doesn't use tracking cookies, so there is no cookie banner. Our server logs requests (including IP addresses) for security. Messages sent through the support and delete account forms go to our support inbox together with the email address you enter."
+        ]
+      },
+      {
+        "title": "Changes to this policy",
+        "body": [
+          "If we change this policy we'll update the date at the top. For important changes we'll also let you know in the app."
+        ]
+      },
+      {
+        "title": "Contact",
+        "body": [
+          "[Company name], [address]. Email: [contact email]."
+        ]
+      }
+    ]
+  },
+  "DeleteAccount": {
+    "title": "Delete your account",
+    "description": "How to delete your Spillit account in the app or with a web request, and what happens to your data.",
+    "intro": "You can delete your Spillit account at any time: right in the app, or with the form below if you no longer have the app.",
+    "inAppTitle": "In the app (immediate)",
+    "inAppSteps": [
+      "Open Spillit and tap the gear icon on the home screen to open Settings.",
+      "Tap Delete account.",
+      "Confirm. Your account is deleted right away and you are signed out."
+    ],
+    "whatTitle": "What happens when you delete your account",
+    "whatList": [
+      "Your profile is anonymised: your name and profile photo are removed.",
+      "You are removed from all your groups. If you were a group's admin, the role passes to the member who has been in the group the longest. A group with no members left is deleted.",
+      "Your chat messages stay in the conversation but show \"Deleted user\" instead of your name.",
+      "Your coins, unlocked packs, streaks and premium are gone for good. Deletion cannot be undone.",
+      "Your push token and sign-in links are removed and you are signed out on every device."
+    ],
+    "keptTitle": "What we keep",
+    "keptBody": "Purchase records and the coin ledger are kept, without your profile, for as long as tax and accounting laws require. The details are in our Privacy Policy.",
+    "privacyLink": "Read the Privacy Policy",
+    "subscriptionTitle": "Cancel your subscription first",
+    "subscriptionBody": "Deleting your account does not cancel an active subscription in the App Store or Google Play. Cancel it in your store account settings, or the store may keep charging you.",
+    "webTitle": "No app anymore? Request deletion here",
+    "webBody": "Send us this form and we will delete your account within 30 days and confirm by email. We may ask you to confirm that the account is yours first.",
+    "form": {
+      "userIdHint": "Find it in the app under Settings → Account. No longer have the app? Leave it empty and tell us your group names and nickname in the note.",
+      "note": "Note",
+      "noteHint": "Anything that helps us find your account, for example your group names and nickname.",
+      "confirm": "I understand that deletion is permanent and that my coins, packs and premium will be lost.",
+      "submit": "Request deletion",
+      "successTitle": "Request received",
+      "successBody": "We will delete your account within 30 days and write to you at the email address you entered."
+    }
+  },
+  "Support": {
+    "title": "Support",
+    "description": "Contact the Spillit team, report a bug or get help with purchases, plus answers to common questions.",
+    "intro": "Questions, bugs or ideas? We read every message and usually reply within two working days.",
+    "inAppTitle": "Have the app?",
+    "inAppBody": "The fastest way is Settings → Support in the app. Your device details are attached automatically and our replies arrive right in the app.",
+    "formTitle": "Write to us",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Where do I find my User ID?",
+        "a": "Open Settings with the gear icon on the home screen. Your User ID is listed under Account. Include it when you contact us so we can find your account."
+      },
+      {
+        "q": "I got a new phone. Can I keep my account?",
+        "a": "Your account is linked to the app installation. Linking an Apple or Google account for recovery is coming soon. Until then, a fresh install creates a new account, so write to us with your old User ID if you need help."
+      },
+      {
+        "q": "I bought coins but they didn't arrive.",
+        "a": "Purchases can take a minute to confirm. Close and reopen the app. If the coins are still missing after 15 minutes, contact us with the topic \"Purchases & coins\" and include the order number from your store receipt."
+      },
+      {
+        "q": "How do I get a refund?",
+        "a": "Payments are processed by Apple and Google, so refunds are requested there: on iPhone through Apple's \"Report a Problem\" page, on Android in your Google Play order history."
+      },
+      {
+        "q": "How do I cancel a subscription?",
+        "a": "On iPhone: Settings → your name → Subscriptions. On Android: Google Play → Profile → Payments & subscriptions → Subscriptions. Deleting the app does not cancel a subscription."
+      },
+      {
+        "q": "Someone in my group is being mean. What can I do?",
+        "a": "Long-press a message to report it, or report a question or member from its menu. The group admin can remove members, and we review every report."
+      },
+      {
+        "q": "Notifications don't arrive.",
+        "a": "Check that notifications are allowed for Spillit in your phone's settings and turned on in the group's settings. Battery saver modes can delay them too."
+      },
+      {
+        "q": "How do I delete my account?",
+        "a": "In the app: Settings → Delete account. Without the app, use the form on our delete account page."
+      }
+    ]
+  },
+  "Forms": {
+    "required": "required",
+    "optional": "optional",
+    "category": "Topic",
+    "categories": {
+      "CONTACT": "General question",
+      "BUG": "Something isn't working",
+      "FEEDBACK": "Idea or feedback",
+      "PAYMENT": "Purchases & coins",
+      "DELETE_ACCOUNT": "Delete my account"
+    },
+    "email": "Email",
+    "emailHint": "We only use it to reply to you.",
+    "subject": "Subject",
+    "message": "Message",
+    "messageHint": "Tell us what happened. For bugs, what you did and what you expected.",
+    "userId": "User ID",
+    "userIdHint": "Optional. Find it in the app under Settings → Account.",
+    "honeypot": "Leave this field empty",
+    "counter": "{count} of {max} characters",
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "successTitle": "Message sent",
+    "successBody": "Thanks! We'll reply to the email address you entered, usually within two working days.",
+    "again": "Send another message",
+    "errors": {
+      "validation": "Please check the form: a field is missing, too long or the email address isn't valid.",
+      "rateLimited": "You've sent several messages in a short time. Please try again in about an hour.",
+      "network": "We couldn't reach our server. Check your connection and try again.",
+      "generic": "Something went wrong on our side. Please try again later."
+    }
+  },
+  "Invite": {
+    "title": "Group invite",
+    "description": "You've been invited to a group on Spillit, the daily question game for friends.",
+    "invitedTo": "You're invited to",
+    "members": "{count} of {max} members",
+    "full": "This group is full right now. Ask the admin to make room.",
+    "subtitle": "Join your friends on Spillit and answer one question a day together.",
+    "openInApp": "Open in Spillit",
+    "copy": "Copy invite link",
+    "copied": "Link copied",
+    "copyFailed": "Couldn't copy. Select the link and copy it manually.",
+    "linkLabel": "Invite link",
+    "noApp": "Don't have Spillit yet?",
+    "noAppSteps": "Install the app, tap Join a group and paste the invite link. You'll land right in the group.",
+    "loading": "Loading the invite…",
+    "invalidTitle": "This invite doesn't work anymore",
+    "invalidBody": "The link may have been replaced with a new one, or the group was deleted. Ask a friend from the group to send you a fresh invite.",
+    "errorTitle": "We couldn't load this invite",
+    "errorBody": "Please try again in a moment. If you have the app, you can still open the invite there.",
+    "privacy": "We only show the group's name and size here, never who's in it."
+  },
+  "Quick": {
+    "title": "Quick game",
+    "description": "Join a quick game of Spillit right in your browser. No app needed.",
+    "loading": "Loading the game…",
+    "invalidTitle": "This link doesn't work",
+    "invalidBody": "Check the link, or ask the host to share it again.",
+    "errorTitle": "We couldn't load the game",
+    "errorBody": "Check your connection and try again.",
+    "retry": "Try again",
+    "invite": "{host} invites you to a quick game",
+    "players": "{count, plural, one {# player in} other {# players in}}",
+    "alreadyPlaying": "The game is already on. Jump in, you can join mid-round.",
+    "nickname": "Your nickname",
+    "nicknameHint": "{min}–{max} characters. This is how the others will see you.",
+    "join": "Join",
+    "joining": "Joining…",
+    "noApp": "No app needed. You play right here in your browser.",
+    "legal": "By joining you accept the <terms>Terms</terms> and the <privacy>Privacy Policy</privacy>.",
+    "playingAs": "you're {name}",
+    "you": "you",
+    "host": "host",
+    "guest": "guest",
+    "offline": "Connection lost. Reconnecting…",
+    "closed": {
+      "ENDED": {
+        "title": "This game is over",
+        "body": "Ask {host} to start a new one and share the link again."
+      },
+      "GUESTS_OFF": {
+        "title": "This game isn't taking guests",
+        "body": "Ask {host} to turn on guests, then try again."
+      },
+      "FULL": {
+        "title": "This game is full",
+        "body": "No room for more guests right now. Try again if someone leaves."
+      }
+    },
+    "errors": {
+      "NICKNAME_LENGTH": "Your nickname needs {min} to {max} characters.",
+      "NICKNAME_TAKEN": "Someone in this game already uses that nickname. Pick another one.",
+      "TEXT_NOT_ALLOWED": "That nickname isn't allowed. Try a different one.",
+      "RATE_LIMITED": "Too many tries. Wait a moment and try again.",
+      "USER_BANNED": "This device can't join games.",
+      "INVALID_CHOICE": "That answer isn't allowed here. On some questions you can't pick yourself.",
+      "NETWORK": "We couldn't reach the server. Check your connection and try again.",
+      "GENERIC": "Something went wrong. Please try again."
+    },
+    "lobby": {
+      "title": "Waiting for {host} to start",
+      "body": "Stay on this page. The first question will show up here.",
+      "players": "Players ({count})"
+    },
+    "hotSeat": {
+      "label": "Hot seat",
+      "about": "every question is about {name}",
+      "answer": "{name}'s answer",
+      "said": "{name} picked: {answer}",
+      "noAnswer": "{name} didn't answer this one.",
+      "match": "You guessed it.",
+      "miss": "Not this time."
+    },
+    "play": {
+      "progress": "{current} / {total}",
+      "progressLabel": "Question {current} of {total}",
+      "answered": "{answered} of {total} answered",
+      "anonymous": "Anonymous",
+      "pickOne": "Tap your answer",
+      "pickMany": "Pick one or more",
+      "pickDuo": "Pick a duo",
+      "vs": "VS",
+      "confirm": "Confirm ({count})",
+      "teamsHint": "Put everyone in a team",
+      "teamsPlaced": "{placed} of {total} placed",
+      "teamsConfirm": "Lock in the teams",
+      "putIn": "Put {name} in {team}",
+      "votedTitle": "Your vote is in",
+      "yourPick": "Your pick: {answer}",
+      "waitingOthers": "Waiting for the others…",
+      "nextSoon": "Waiting for {host} to move on…",
+      "loadingQuestion": "Getting the question…",
+      "unsupportedTitle": "This question can only be answered in the app",
+      "unsupportedBody": "Hang tight, the next one will show up here."
+    },
+    "results": {
+      "votes": "{count, plural, one {# vote} other {# votes}}",
+      "winner": "winner",
+      "yours": "Your pick",
+      "hidden": "Results stay hidden until at least {count} people vote.",
+      "anonymousNote": "Anonymous question: nobody sees who voted for what.",
+      "noVotes": "Nobody voted on this one.",
+      "didntVote": "You didn't vote on this one.",
+      "teamsAgree": "{percent}% agree",
+      "teamsEmpty": "Nobody here"
+    },
+    "announce": {
+      "results": "The results are in."
+    },
+    "summary": {
+      "title": "That's the game",
+      "mostPicked": "Most picked",
+      "mostInSync": "Most in sync",
+      "votes": "{count, plural, one {# vote} other {# votes}}",
+      "matches": "{count, plural, one {# match} other {# matches}}",
+      "knowsBest": "Who knows {name} best",
+      "knowsScore": "{matches} of {total}",
+      "questions": "Who won what",
+      "tie": "No clear winner",
+      "noVotes": "No votes"
+    },
+    "cta": {
+      "title": "Want this every day with your friends?",
+      "body": "Spillit sends your group one question a day. Everyone votes, then the results spill.",
+      "joinGroup": "Ask to join this group",
+      "joinGroupHint": "Opens the group's invite. With the app installed, you land right in {host}'s group."
+    },
+    "ended": {
+      "cancelledTitle": "The game was called off",
+      "cancelledBody": "{host} ended it before it got going. Ask for a new link when the next one starts.",
+      "removedTitle": "The host removed you from this game",
+      "removedBody": "You can no longer play in this round.",
+      "goneTitle": "This game is no longer available",
+      "goneBody": "It may have ended, or this browser is no longer part of it."
+    }
+  },
+  "NotFound": {
+    "title": "Nothing to spill here",
+    "body": "This page doesn't exist.",
+    "back": "Back to home"
+  },
+  "Footer": {
+    "tagline": "Daily questions for your friend group.",
+    "legal": "Legal and help",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "deleteAccount": "Delete account",
+    "support": "Support",
+    "copyright": "© {year} Spillit"
+  },
+  "Theme": {
+    "label": "Theme",
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark"
+  }
+}
