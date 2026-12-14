@@ -15,14 +15,14 @@ export type ShowcasePack = {
 };
 
 export const showcasePacks: readonly ShowcasePack[] = [
-  { key: 'goodVibes', slug: 'good-vibes', emoji: '🥰', gradient: ['#FF4FA3', '#FFC93D'], adult: false },
-  { key: 'duoVsDuo', slug: 'duo-vs-duo', emoji: '🤝', gradient: ['#00C6FF', '#7B2FF7'], adult: false },
-  { key: 'spicy', slug: 'spicy', emoji: '🌶️', gradient: ['#FF1744', '#FF9100'], adult: true },
-  { key: 'jobs', slug: 'jobs', emoji: '👷', gradient: ['#FF9F1C', '#2EC4B6'], adult: false },
-  { key: 'manoAMano', slug: 'mano-a-mano', emoji: '⚔️', gradient: ['#D500F9', '#FF1744'], adult: false },
-  { key: 'whatWouldTheyDo', slug: 'what-would-you-do', emoji: '🤷', gradient: ['#00C853', '#C6FF00'], adult: false },
-  { key: 'teams', slug: 'teams', emoji: '🛡️', gradient: ['#FF6D00', '#FFD600'], adult: false },
-  { key: 'classOfOurs', slug: 'class', emoji: '📚', gradient: ['#2979FF', '#00E676'], adult: false },
+  { key: 'goodVibes', slug: 'good-vibes', emoji: '🥰', gradient: ['#CA7DA1', '#C7B075'], adult: false },
+  { key: 'duoVsDuo', slug: 'duo-vs-duo', emoji: '🤝', gradient: ['#4A9DB5', '#8866C0'], adult: false },
+  { key: 'spicy', slug: 'spicy', emoji: '🌶️', gradient: ['#BC5A6D', '#B5874A'], adult: true },
+  { key: 'jobs', slug: 'jobs', emoji: '👷', gradient: ['#BD955E', '#4AB5AB'], adult: false },
+  { key: 'manoAMano', slug: 'mano-a-mano', emoji: '⚔️', gradient: ['#A64AB5', '#BC5A6D'], adult: false },
+  { key: 'whatWouldTheyDo', slug: 'what-would-you-do', emoji: '🤷', gradient: ['#4AB576', '#9DB54A'], adult: false },
+  { key: 'teams', slug: 'teams', emoji: '🛡️', gradient: ['#B5784A', '#B5A44A'], adult: false },
+  { key: 'classOfOurs', slug: 'class', emoji: '📚', gradient: ['#6789C1', '#4AB581'], adult: false },
 ];
 
 export const packGradient = ([from, to]: readonly [string, string]) => `linear-gradient(135deg, ${from}, ${to})`;
